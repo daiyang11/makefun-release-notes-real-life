@@ -1,0 +1,1 @@
+v1.0.3 — Patched the 3 a.m. wake-up that replays an embarrassing moment from 2019. Known issue: the patch is just a glass of water.
